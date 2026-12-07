@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
+    "debug": "4.3.4",
     "etag": "1.7.0"
   }
 }

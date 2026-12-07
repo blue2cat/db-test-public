@@ -9,15 +9,34 @@
 	"projects": {
 		".": {
 			"dependencies": {
+				"debug": "4.3.4",
 				"etag": "1.7.0",
 			},
 		},
 	},
 
 	"packages": {
+		"debug@4.3.4": {
+			"integrity": "sha512-PRWFHuSU3eDtQJPvnNY7Jcket1j0t5OuOsFzPPzsekD52Zl8qUfFIPEiswXqIvHWGVHOgX+7G/vCNNhehwxfkQ==",
+			"engines": {"node": ">=6.0"},
+			"peerDependencies": {
+				"supports-color": {
+					"specifier": "*",
+					"optional": true,
+				},
+			},
+			"dependencies": {
+				"ms": "2.1.2",
+			},
+		},
+
 		"etag@1.7.0": {
 			"integrity": "sha512-Mbv5pNpLNPrm1b4rzZlZlfTRpdDr31oiD43N362sIyvSWVNu5Du33EcJGzvEV4YdYLuENB1HzND907cQkFmXNw==",
 			"engines": {"node": ">= 0.6"},
+		},
+
+		"ms@2.1.2": {
+			"integrity": "sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==",
 		},
 	},
 }
